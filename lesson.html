@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lição - CodeLingo</title>
+    <link rel="stylesheet" href="/src/styles/main.css">
+  </head>
+  <body>
+    <div id="lesson-root">
+      <div class="lesson-container">
+        <header class="lesson-header">
+          <button class="btn-close" id="closeLesson">
+            <span class="close-icon">✕</span>
+          </button>
+          <div class="lesson-progress-bar">
+            <div class="lesson-progress-fill" id="lessonProgress"></div>
+          </div>
+          <button class="btn-close invisible"></button>
+        </header>
+
+        <main class="lesson-content">
+          <div class="mascot-container">
+            <img src="/images/files_8316164-1764464442122-robo.png" alt="Mascote" class="mascot" id="mascot">
+            <div class="speech-bubble hidden" id="speechBubble"></div>
+          </div>
+
+          <div class="question-container" id="questionContainer">
+            <h2 class="question-title" id="questionTitle"></h2>
+            <div class="question-code hidden" id="questionCode"></div>
+            <div class="question-options" id="questionOptions"></div>
+          </div>
+
+          <div class="lesson-footer">
+            <button class="btn-check disabled" id="checkButton">VERIFICAR</button>
+          </div>
+        </main>
+
+        <div class="feedback-overlay hidden" id="feedbackOverlay">
+          <div class="feedback-content">
+            <div class="feedback-icon" id="feedbackIcon"></div>
+            <h2 class="feedback-title" id="feedbackTitle"></h2>
+            <p class="feedback-message" id="feedbackMessage"></p>
+            <button class="btn-continue" id="continueButton">CONTINUAR</button>
+          </div>
+        </div>
+
+        <div class="lesson-complete-overlay hidden" id="lessonCompleteOverlay">
+          <div class="complete-content">
+            <div class="complete-animation">
+              <div class="trophy-icon">🏆</div>
+              <div class="confetti"></div>
+            </div>
+            <h2 class="complete-title">Lição Completa!</h2>
+            <div class="complete-stats">
+              <div class="complete-stat">
+                <div class="stat-label">XP Ganho</div>
+                <div class="stat-value" id="xpEarned">+50</div>
+              </div>
+              <div class="complete-stat">
+                <div class="stat-label">Precisão</div>
+                <div class="stat-value" id="accuracy">100%</div>
+              </div>
+            </div>
+            <button class="btn-continue-lesson" id="completeContinue">CONTINUAR</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/lesson.js"></script>
+  </body>
+</html>
